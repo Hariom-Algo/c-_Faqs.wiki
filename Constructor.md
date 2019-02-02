@@ -1,9 +1,9 @@
 # Constructor with parameter pack example
 
-`template <class U>
- class X
- {
- public:
+```
+template <class U>
+class X{
+public:
     vector<U> v;
     template <class T>
     X(T n) {
@@ -13,5 +13,6 @@
     X(T n, T2... rest) {
         v.push_back(n);
         X(rest...);
-   }
-  };`
+    }
+};  
+```
