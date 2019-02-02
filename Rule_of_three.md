@@ -1,0 +1,1 @@
+1. [Rule_of_three](https://en.cppreference.com/w/cpp/language/rule_of_three)
