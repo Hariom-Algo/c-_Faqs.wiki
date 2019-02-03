@@ -63,3 +63,12 @@ The order of member initializers in the list is irrelevant: the actual order of 
 (Note: if initialization order was controlled by the appearance in the member initializer lists of different constructors, then the destructor wouldn't be able to ensure that the order of destruction is the reverse of the order of construction)
 
 When a program creates a derived-class object, the derived-class constructor immediately calls the base-class constructor, the base-class constructor’s body executes, then the derived class’s member initializers execute and finally the derived-class constructor’s body executes. This process cascades up the hierarchy if it contains more than two levels.
+
+
+Private constructor:
+Factory method
+Can be intialized by static function or external like friend
+
+Private destructor:
+Protects from destructing automatically
+can be used explicitly life time
