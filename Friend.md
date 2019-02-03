@@ -1,5 +1,6 @@
-Friend function or class has access to everything 
+1. Friend function or class has access to everything 
 private public and protected
+2.Friendship is not inherited and nor it is transitive
 
 ```
 //
