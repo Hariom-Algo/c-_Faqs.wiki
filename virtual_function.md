@@ -1,7 +1,10 @@
-1. Virtual is used to create a methods that are chosen at run time
-2. When a method is declared virtual, the most derived version of that method is executed at runtime
-3. This incurs extra run time cost
-4. If a signature of derived class matches the signature of a member in a base class , the derived method is automatically virtual 
+[Virtual function](https://en.cppreference.com/w/cpp/language/virtual)
+* Virtual specifier specifies that the non static member function is virtual and supports dynamic dispatch.
+* Virtual functions are member functions whose behaviour can be overridden in derived class.
+* Virtual is used to create a methods that are chosen at run time
+* When a method is declared virtual, the most derived version of that method is executed at runtime
+* This incurs extra run time cost
+* If a signature of derived class matches the signature of a member in a base class , the derived method is automatically virtual 
 
 ```
 //
