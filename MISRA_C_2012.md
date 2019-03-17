@@ -5,3 +5,6 @@ Assembly language shall be encapsulated and isolated”
  
 Rules are classified as “ single translation unit ” or “ system” rules – reflecting the scope of the analysis which will be necessary in order to claim compliance. Compliance with some rules can be determined from analysis of a single translation unit – often from a small section of code. Other rules may require a much more extensive analysis of the entire code base.
 It is now explicitly recognized that compliance with some rules can never be guaranteed, however well defined the rule may be and however sophisticated the available tool support. This property of a coding rule is known as “ decidability”. A decidable rule is one where, in theory, an analysis tool can always decide unequivocally whether the rule
+
+
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.457.7274&rep=rep1&type=pdf
